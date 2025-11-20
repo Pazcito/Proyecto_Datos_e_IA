@@ -1,0 +1,230 @@
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Variables de color UAO */
+:root {
+    --uao-red: #8a1428;
+    --uao-dark-red: #8a1428;
+    --uao-light: #F8F9FA;
+    --uao-gray: #333333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Header del formulario */
+.form-header {
+    background: linear-gradient(135deg, var(--uao-red) 0%, var(--uao-dark-red) 100%);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-header h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.form-header p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* Contenedor principal */
+.form-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px 3rem;
+}
+
+/* Tarjeta del formulario */
+.form-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+/* Secciones */
+.section-title {
+    color: var(--uao-red);
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--uao-red);
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--uao-red);
+    box-shadow: 0 0 0 0.2rem rgba(139, 21, 56, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--uao-gray);
+    margin-bottom: 0.5rem;
+}
+
+/* Checkboxes personalizados */
+.custom-checkbox {
+    background: #f8f9fa;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.custom-checkbox:hover {
+    background: #fff;
+    border-color: var(--uao-red);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.custom-checkbox input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--uao-red);
+}
+
+.custom-checkbox.checked {
+    background: rgba(139, 21, 56, 0.05);
+    border-color: var(--uao-red);
+}
+
+.custom-checkbox label {
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 0;
+    margin-left: 0.5rem;
+}
+
+/* Términos y condiciones */
+.terms-box {
+    background: #f8f9fa;
+    border-left: 4px solid var(--uao-red);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.terms-box h5 {
+    color: var(--uao-red);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.terms-box p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+/* Alerta de límite */
+.limit-alert {
+    display: none;
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+/* Footer */
+.footer-uao {
+    background: var(--uao-red);
+    color: white;
+    padding: 3rem 0 2rem;
+    margin-top: 4rem;
+}
+
+.footer-uao h5 {
+    color: #FFC107;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.footer-uao a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-uao a:hover {
+    color: #FFC107;
+}
+
+.social-icons a {
+    font-size: 1.8rem;
+    margin: 0 0.5rem;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+    color: #FFC107;
+}
+
+.footer-bottom {
+    background: var(--uao-dark-red);
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+/* Botón de envío */
+.btn-uao {
+    background: var(--uao-red);
+    color: white;
+    border: none;
+    padding: 0.9rem 2.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-uao:hover {
+    background: var(--uao-dark-red);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 21, 56, 0.3);
+    color: white;
+}
+
+.recommendationsTitle{
+    display: none;
+}
+/* Responsivo */
+@media (max-width: 768px) {
+    .form-header {
+        padding: 2rem 0;
+    }
+
+    .form-card {
+        padding: 1.5rem;
+    }
+
+    .custom-checkbox {
+        padding: 0.8rem 1rem;
+    }
+}

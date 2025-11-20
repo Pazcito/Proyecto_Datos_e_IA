@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario - Deporte y Recreación UAO</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========== HEADER DEL FORMULARIO ========== -->
+    <div class="form-header">
+        <div class="container text-center">
+            <h1>Programa de Deporte y Recreación</h1>
+            <p class="lead">Universidad Autónoma de Occidente</p>
+            <p>Tu opinión es importante para mejorar tu experiencia universitaria</p>
+        </div>
+    </div>
+
+    <!-- ========== CONTENEDOR PRINCIPAL ========== -->
+    <div class="form-container">
+
+        <!-- ========== TÉRMINOS Y CONDICIONES ========== -->
+        <div class="terms-box">
+            <h5>Términos y Condiciones</h5>
+            <p><strong>Propósito del formulario:</strong> Este formulario tiene como objetivo conocer tus intereses y
+                necesidades en relación con los programas de deporte, recreación, arte, cultura y desarrollo humano
+                ofrecidos por la Universidad Autónoma de Occidente.</p>
+            <div class="custom-checkbox">
+                <input type="checkbox" id="autorizacion" required>
+                <label for="autorizacion"><strong>Autorizo el tratamiento de mis datos personales (ver
+                        autorización)</strong></label>
+            </div>
+
+            <!-- ========== FORMULARIO PRINCIPAL ========== -->
+            <form id="mainForm" class="form-card">
+
+                <!-- Sección: Datos del estudiante -->
+                <div class="mb-4">
+                    <h3 class="section-title"><i class="fas fa-user me-2"></i>Datos del Estudiante</h3>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="nombreEstudiante" class="form-label">Nombre Completo *</label>
+                            <input type="text" class="form-control" id="nombreEstudiante" required
+                                placeholder="Ingresa tu nombre completo">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="codigoEstudiante" class="form-label">Código del Estudiante *</label>
+                            <input type="text" class="form-control" id="codigoEstudiante" required
+                                placeholder="Ej: 2021217899">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección: Aspectos de mejora -->
+                <!-- Sección: Aspectos de mejora -->
+                <div class="mb-4">
+                    <h3 class="section-title"><i class="fas fa-chart-line me-2"></i>Aspectos de Mejora</h3>
+
+                    <label class="form-label">¿Qué aspectos te gustaría mejorar o implementar en tu vida por medio de un
+                        programa de deporte y recreación? *</label>
+                    <p class="text-muted small mb-3"><i class="fas fa-info-circle me-1"></i>Selecciona máximo 2 opciones
+                    </p>
+
+                    <div id="aspectosContainer">
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto1" name="aspectos" value="Trabajo en equipo">
+                            <label for="aspecto1">Trabajo en equipo</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto2" name="aspectos" value="Competencias individuales">
+                            <label for="aspecto2">Competencias individuales</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto3" name="aspectos" value="Condición física">
+                            <label for="aspecto3">Condición física</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto4" name="aspectos" value="Resistencia">
+                            <label for="aspecto4">Resistencia</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto5" name="aspectos" value="Coordinación">
+                            <label for="aspecto5">Coordinación</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto6" name="aspectos" value="Agilidad">
+                            <label for="aspecto6">Agilidad</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto7" name="aspectos" value="Fuerza">
+                            <label for="aspecto7">Fuerza</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto8" name="aspectos" value="Técnica">
+                            <label for="aspecto8">Técnica</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto9" name="aspectos" value="Estrategia">
+                            <label for="aspecto9">Estrategia</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto10" name="aspectos" value="Baile / Ritmo">
+                            <label for="aspecto10">Baile / Ritmo</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="aspecto11" name="aspectos" value="Estiramiento y relajación">
+                            <label for="aspecto11">Estiramiento y relajación</label>
+                        </div>
+
+                    </div>
+
+                    <div class="limit-alert" id="limitAlert">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <strong>Límite alcanzado:</strong> Solo puedes seleccionar máximo 2 opciones. Se deseleccionó tu
+                        primera opción.
+                    </div>
+                </div>
+
+
+                <!-- Sección: Horarios -->
+                <div class="mb-4">
+                    <h3 class="section-title"><i class="fas fa-clock me-2"></i>Disponibilidad Horaria</h3>
+
+                    <label class="form-label">¿En qué horario prefieres realizar actividades deportivas? *</label>
+                    <p class="text-muted small mb-3"><i class="fas fa-info-circle me-1"></i>Selecciona una opción</p>
+
+                    <div>
+                        <div class="custom-checkbox">
+                            <input type="radio" name="horario" id="horarioManana" value="Mañana" required>
+                            <label for="horarioManana">Mañana (6:00 a.m. - 12:00 p.m.)</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="radio" name="horario" id="horarioTarde" value="Tarde">
+                            <label for="horarioTarde">Tarde (12:00 p.m. - 6:00 p.m.)</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="radio" name="horario" id="horarioNoche" value="Noche">
+                            <label for="horarioNoche">Noche (6:00 p.m. - 10:00 p.m.)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección: Correo y preferencias -->
+                <div class="mb-4">
+                    <h3 class="section-title"><i class="fas fa-envelope me-2"></i>Preferencias de Comunicación</h3>
+
+                    <div class="mb-3">
+                        <label for="correoEstudiante" class="form-label">Correo Electrónico *</label>
+                        <input type="email" class="form-control" id="correoEstudiante" required
+                            placeholder="tu.correo@uao.edu.co">
+                    </div>
+
+                    <label class="form-label mt-3">¿Sobre qué temas te gustaría recibir información?</label>
+                    <p class="text-muted small mb-3"><i class="fas fa-info-circle me-1"></i>Puedes seleccionar todas las
+                        opciones que desees</p>
+
+                    <div>
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="tema1" name="temas" value="Deporte y recreación">
+                            <label for="tema1">Deporte y recreación</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="tema2" name="temas" value="Arte y cultura">
+                            <label for="tema2">Arte y cultura</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="tema3" name="temas" value="Desarrollo humano">
+                            <label for="tema3">Desarrollo humano</label>
+                        </div>
+
+                        <div class="custom-checkbox">
+                            <input type="checkbox" id="tema4" name="temas" value="CASA">
+                            <label for="tema4">CASA</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botón de envío -->
+                <div class="text-center mt-4">
+                    <button type="submit" class="btn btn-uao">
+                        <i class="fas fa-paper-plane me-2"></i>Enviar Formulario
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- ========== SECCIÓN DE RECOMENDACIONES ========== -->
+        <div class="recommendations-section" id="recommendationsSection" style="display:none;">
+            <h2 id="recommendationsTitle">Recomendaciones</h2>
+            <div id="recommendationsContent"></div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
